@@ -18,6 +18,7 @@ class Player {
 -str name
 -str role
 -Card[] hand
++input()
 }
 class Daifugo {
 -int id
@@ -27,6 +28,7 @@ class Daifugo {
 +round_destroy()
 +distribute_cards()
 +unfair_trade()
++assign_role()
 }
 class RuleApplier {
 -int[] card_rank [14, 12, 13, 1, 2, 3, 4, ..., 11]
