@@ -41,18 +41,5 @@ backend/
  │    ├─  urls.py
  │    ├─  asgi.py
  │    └─  wsgi.py
- │
- ├─ static/
- │    ├─ polls/
- │    │    └─ images/
- │    │          └─ background.gif
- │    └─ style.css
- ├─ templates/
- │     ├─ admin/
- │     │    └─ base_site.html
- │     └─  polls/
- │           ├─ detail.html
- │           ├─ index.html
- │           └─ results.html
  └─ manage.py
 ```
