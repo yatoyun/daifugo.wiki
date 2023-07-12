@@ -16,11 +16,17 @@ class ExtraRules {
 }
 class Player {
 -str name
+-str role
 -Card[] hand
 }
 class Daifugo {
--str name
-
+-int id
+-int round
++round_init()
++round_update()
++round_destroy()
++distribute_cards()
++unfair_trade()
 }
 class RuleApplier {
 -int[] card_rank [14, 12, 13, 1, 2, 3, 4, ..., 11]
