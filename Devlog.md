@@ -1,10 +1,10 @@
 Devlog
 
-### frontend
+### Frontend
 - TypeScript (Next.js)
 - Vercel
 
-### backend
+### Backend
 - Python (Django)
 
 ### 機能
