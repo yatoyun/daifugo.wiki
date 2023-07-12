@@ -1,5 +1,3 @@
-Design
-
 ## Classes
 ```mermaid
 classDiagram
@@ -13,7 +11,7 @@ class Deck {
 +init()
 +shuffle()
 }
-class Rule {
+class ExtraRules {
 -str rule_name
 }
 class Player {
@@ -24,9 +22,9 @@ class Daifugo {
 -str name
 
 }
-class Checker {
+class RuleApplier {
 -int[] card_rank [14, 12, 13, 1, 2, 3, 4, ..., 11]
-- Rule rule
+- ExtraRules rules
 +revolutionize()
 }
 
@@ -34,5 +32,6 @@ Card <-- Deck
 Card <-- Player
 Deck <-- Daifugo
 Player <-- Daifugo
-Rule <-- Daifugo
+ExtraRules <-- RuleApplier
+RuleApplier <-- Daifugo
 ```
