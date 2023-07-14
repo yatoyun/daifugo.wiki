@@ -3,6 +3,7 @@ Devlog
 ### Frontend
 - TypeScript (Next.js)
 - Vercel
+- Tailwindcss
 
 ### Backend
 - Python (Django)
